@@ -1,0 +1,199 @@
+{
+  "nav": {
+    "explore": "发现工具",
+    "categories": "分类",
+    "new": "新上线",
+    "submitTool": "提交工具",
+    "signIn": "登录"
+  },
+  "hero": {
+    "badge": "🚀 每日更新最新 AI 工具",
+    "title": "发现改变工作方式的<br /><span>AI 工具</span>",
+    "subtitle": "精选全球最新 AI 软件，帮你找到提效神器",
+    "searchPlaceholder": "搜索 AI 工具，例如：写作、编程、设计...",
+    "searchButton": "搜索",
+    "stats": {
+      "toolsListed": "已收录工具",
+      "addedThisWeek": "本周新增",
+      "categories": "工具分类",
+      "monthlyVisitors": "月访问量"
+    }
+  },
+  "categories": {
+    "title": "浏览分类",
+    "all": "🔥 全部",
+    "writing": "✍️ 写作",
+    "coding": "💻 编程",
+    "imageGen": "🎨 图像生成",
+    "audio": "🎵 音频/音乐",
+    "video": "🎬 视频",
+    "analytics": "📊 数据分析",
+    "aiAssistant": "🤖 AI 助手",
+    "marketing": "📧 营销",
+    "research": "🔍 搜索/研究",
+    "devTools": "🛠️ 开发工具",
+    "education": "📚 教育"
+  },
+  "featured": {
+    "title": "⭐ 精选推荐",
+    "viewAll": "查看全部 →",
+    "badge": "⭐ 精选"
+  },
+  "newLaunches": {
+    "title": "🆕 今日新上线",
+    "viewAll": "查看全部 →",
+    "newBadge": "NEW"
+  },
+  "toolCard": {
+    "upvote": "▲"
+  },
+  "pricing": {
+    "title": "选择收录方案",
+    "subtitle": "把你的 AI 工具展示给 12万+ 月访用户",
+    "free": {
+      "name": "免费试用",
+      "price": "$0",
+      "description": "适合想先了解平台的开发者",
+      "features": [
+        "基础工具页面",
+        "搜索可见",
+        "社区投票"
+      ],
+      "cta": "免费提交",
+      "note": "*免费工具审核较慢，排序靠后"
+    },
+    "basic": {
+      "name": "基础收录",
+      "price": "$29",
+      "priceNote": "一次性",
+      "description": "永久展示，长期引流",
+      "badge": "🔥 最受欢迎",
+      "features": [
+        "永久展示",
+        "优先审核 (24h)",
+        "完整工具详情页",
+        "搜索优先排序",
+        "分类页展示"
+      ],
+      "cta": "立即提交"
+    },
+    "featured": {
+      "name": "精选推荐",
+      "price": "$99",
+      "priceNote": "/月",
+      "description": "最大曝光，适合新品推广",
+      "features": [
+        "首页精选位置",
+        "⭐ 精选徽章",
+        "Newsletter 推荐",
+        "社交媒体宣传",
+        "数据统计报告",
+        "专属客服支持"
+      ],
+      "cta": "开始推广"
+    },
+    "faq": {
+      "title": "❓ 常见问题",
+      "q1": "审核标准是什么？",
+      "a1": "工具需真实可用，有明确 AI 功能，无违法内容。",
+      "q2": "支持什么支付方式？",
+      "a2": "Stripe（信用卡）、支付宝、微信支付。",
+      "q3": "被拒退款吗？",
+      "a3": "被拒全额退款，修改后可重新提交。",
+      "q4": "可以修改工具信息吗？",
+      "a4": "上线后可免费修改工具描述、截图和标签。"
+    }
+  },
+  "submit": {
+    "title": "📤 提交你的 AI 工具",
+    "subtitle": "填写以下信息，付款后进入审核队列，通过后即可上线展示",
+    "form": {
+      "toolName": "工具名称 *",
+      "toolNamePlaceholder": "例如：PromptOS",
+      "websiteUrl": "官网地址 *",
+      "category": "工具分类 *",
+      "categoryPlaceholder": "选择分类...",
+      "pricingModel": "定价模式 *",
+      "pricingPlaceholder": "选择定价...",
+      "description": "工具简介 * (50-200字)",
+      "descriptionPlaceholder": "简要介绍你的工具是做什么的，解决什么问题...",
+      "tags": "标签（用逗号分隔）",
+      "tagsPlaceholder": "例如：写作, AI, 效率, ChatGPT",
+      "screenshot": "产品截图 / Logo",
+      "screenshotText": "拖拽文件或点击上传 (PNG, JPG, max 5MB)",
+      "contactEmail": "联系邮箱 *",
+      "choosePlan": "选择收录方案",
+      "basicPlan": "基础收录 — $29 一次性",
+      "basicPlanDesc": "永久展示，工具详情页，基础搜索收录",
+      "featuredPlan": "精选推荐 — $99/月",
+      "featuredPlanDesc": "首页精选展示 + ⭐精选标签 + 优先排序 + Newsletter 推荐",
+      "submitButton": "💳 去付款并提交",
+      "paymentNote": "支持 Stripe / 支付宝 / 微信支付 · 付款后 48h 内审核"
+    },
+    "categories": {
+      "aiAssistant": "AI 助手",
+      "writing": "写作",
+      "coding": "编程",
+      "imageGeneration": "图像生成",
+      "video": "视频",
+      "audio": "音频/音乐",
+      "dataAnalytics": "数据分析",
+      "marketing": "营销"
+    },
+    "pricingModels": {
+      "free": "免费",
+      "freemium": "免费 + 付费",
+      "subscription": "付费订阅",
+      "oneTimePurchase": "一次性购买"
+    }
+  },
+  "toolDetail": {
+    "breadcrumb": {
+      "home": "首页"
+    },
+    "visitWebsite": "🔗 访问网站",
+    "upvoteButton": "▲ 点赞",
+    "score": "综合评分",
+    "toolInfo": "工具信息",
+    "launched": "上线时间",
+    "pricing": "定价",
+    "platform": "平台",
+    "language": "语言",
+    "tags": "标签",
+    "about": "关于 {name}"
+  },
+  "admin": {
+    "title": "管理后台",
+    "login": "管理员登录",
+    "password": "密码",
+    "loginButton": "登录",
+    "logout": "退出",
+    "pendingSubmissions": "待审核提交",
+    "liveTools": "已上线工具",
+    "approve": "批准",
+    "reject": "拒绝",
+    "delete": "删除",
+    "noSubmissions": "暂无待审核提交",
+    "noTools": "暂无已上线工具"
+  },
+  "footer": {
+    "description": "发现全球最新 AI 工具，帮助你找到提升效率的利器。每日更新，精选推荐。",
+    "product": "产品",
+    "browseAll": "浏览全部",
+    "todayLaunches": "今日新增",
+    "featured": "精选推荐",
+    "rankings": "工具排行",
+    "submit": "收录",
+    "submitTool": "提交工具",
+    "pricing": "收费方案",
+    "guidelines": "收录标准",
+    "faq": "常见问题",
+    "about": "关于",
+    "aboutUs": "关于我们",
+    "contact": "联系方式",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "copyright": "© 2026 AIHub. 版权所有。",
+    "madeWith": "Made with ❤️"
+  }
+}

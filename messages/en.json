@@ -1,0 +1,199 @@
+{
+  "nav": {
+    "explore": "Explore",
+    "categories": "Categories",
+    "new": "New",
+    "submitTool": "Submit Tool",
+    "signIn": "Sign In"
+  },
+  "hero": {
+    "badge": "🚀 New AI tools updated daily",
+    "title": "Discover AI Tools That<br /><span>Change How You Work</span>",
+    "subtitle": "Curated collection of the best new AI software to supercharge your productivity",
+    "searchPlaceholder": "Search AI tools, e.g. writing, coding, design...",
+    "searchButton": "Search",
+    "stats": {
+      "toolsListed": "Tools Listed",
+      "addedThisWeek": "Added This Week",
+      "categories": "Categories",
+      "monthlyVisitors": "Monthly Visitors"
+    }
+  },
+  "categories": {
+    "title": "Browse Categories",
+    "all": "🔥 All",
+    "writing": "✍️ Writing",
+    "coding": "💻 Coding",
+    "imageGen": "🎨 Image Gen",
+    "audio": "🎵 Audio",
+    "video": "🎬 Video",
+    "analytics": "📊 Analytics",
+    "aiAssistant": "🤖 AI Assistant",
+    "marketing": "📧 Marketing",
+    "research": "🔍 Research",
+    "devTools": "🛠️ Dev Tools",
+    "education": "📚 Education"
+  },
+  "featured": {
+    "title": "⭐ Featured Tools",
+    "viewAll": "View All →",
+    "badge": "⭐ Featured"
+  },
+  "newLaunches": {
+    "title": "🆕 Today's New Launches",
+    "viewAll": "View All →",
+    "newBadge": "NEW"
+  },
+  "toolCard": {
+    "upvote": "▲"
+  },
+  "pricing": {
+    "title": "Choose a Plan",
+    "subtitle": "Get your AI tool in front of 120K+ monthly visitors",
+    "free": {
+      "name": "Free",
+      "price": "$0",
+      "description": "Good for testing the waters",
+      "features": [
+        "Basic tool page",
+        "Search visibility",
+        "Community voting"
+      ],
+      "cta": "Submit for Free",
+      "note": "*Free listings have slower review & lower ranking"
+    },
+    "basic": {
+      "name": "Basic Listing",
+      "price": "$29",
+      "priceNote": "one-time",
+      "description": "Permanent exposure, long-term traffic",
+      "badge": "🔥 Most Popular",
+      "features": [
+        "Permanent listing",
+        "Priority review (24h)",
+        "Full detail page",
+        "Priority search ranking",
+        "Category page placement"
+      ],
+      "cta": "Submit Now"
+    },
+    "featured": {
+      "name": "Featured",
+      "price": "$99",
+      "priceNote": "/mo",
+      "description": "Maximum exposure for new launches",
+      "features": [
+        "Homepage featured slot",
+        "⭐ Featured badge",
+        "Newsletter mention",
+        "Social media shoutout",
+        "Analytics report",
+        "Dedicated support"
+      ],
+      "cta": "Start Featuring"
+    },
+    "faq": {
+      "title": "❓ FAQ",
+      "q1": "What are the review criteria?",
+      "a1": "Tools must be live, have a clear AI feature, and contain no illegal content.",
+      "q2": "What payment methods are accepted?",
+      "a2": "Stripe (credit card), Alipay, and WeChat Pay.",
+      "q3": "Do you refund rejected submissions?",
+      "a3": "Yes, full refund on rejection. You may resubmit after revisions.",
+      "q4": "Can I update my tool listing?",
+      "a4": "Yes, you can freely update your description, screenshots, and tags after going live."
+    }
+  },
+  "submit": {
+    "title": "📤 Submit Your AI Tool",
+    "subtitle": "Fill in the details below. After payment, your tool enters the review queue and goes live within 48h.",
+    "form": {
+      "toolName": "Tool Name *",
+      "toolNamePlaceholder": "e.g. PromptOS",
+      "websiteUrl": "Website URL *",
+      "category": "Category *",
+      "categoryPlaceholder": "Select category...",
+      "pricingModel": "Pricing Model *",
+      "pricingPlaceholder": "Select pricing...",
+      "description": "Description * (50–200 words)",
+      "descriptionPlaceholder": "Briefly describe what your tool does and what problem it solves...",
+      "tags": "Tags (comma-separated)",
+      "tagsPlaceholder": "e.g. writing, AI, productivity, ChatGPT",
+      "screenshot": "Screenshot / Logo",
+      "screenshotText": "Drag & drop or click to upload (PNG, JPG, max 5MB)",
+      "contactEmail": "Contact Email *",
+      "choosePlan": "Choose a Plan",
+      "basicPlan": "Basic Listing — $29 one-time",
+      "basicPlanDesc": "Permanent listing, full detail page, search indexing",
+      "featuredPlan": "Featured — $99/month",
+      "featuredPlanDesc": "Homepage featured slot + ⭐ badge + priority ranking + Newsletter mention",
+      "submitButton": "💳 Pay & Submit",
+      "paymentNote": "Stripe / Alipay / WeChat Pay · Review completed within 48h of payment"
+    },
+    "categories": {
+      "aiAssistant": "AI Assistant",
+      "writing": "Writing",
+      "coding": "Coding",
+      "imageGeneration": "Image Generation",
+      "video": "Video",
+      "audio": "Audio / Music",
+      "dataAnalytics": "Data Analytics",
+      "marketing": "Marketing"
+    },
+    "pricingModels": {
+      "free": "Free",
+      "freemium": "Freemium",
+      "subscription": "Subscription",
+      "oneTimePurchase": "One-time Purchase"
+    }
+  },
+  "toolDetail": {
+    "breadcrumb": {
+      "home": "Home"
+    },
+    "visitWebsite": "🔗 Visit Website",
+    "upvoteButton": "▲ Upvote",
+    "score": "Score",
+    "toolInfo": "Tool Info",
+    "launched": "Launched",
+    "pricing": "Pricing",
+    "platform": "Platform",
+    "language": "Language",
+    "tags": "Tags",
+    "about": "About {name}"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "login": "Admin Login",
+    "password": "Password",
+    "loginButton": "Login",
+    "logout": "Logout",
+    "pendingSubmissions": "Pending Submissions",
+    "liveTools": "Live Tools",
+    "approve": "Approve",
+    "reject": "Reject",
+    "delete": "Delete",
+    "noSubmissions": "No pending submissions",
+    "noTools": "No live tools yet"
+  },
+  "footer": {
+    "description": "Discover the world's newest AI tools. Find what supercharges your workflow. Updated daily, curated for quality.",
+    "product": "Product",
+    "browseAll": "Browse All",
+    "todayLaunches": "Today's Launches",
+    "featured": "Featured",
+    "rankings": "Rankings",
+    "submit": "Submit",
+    "submitTool": "Submit a Tool",
+    "pricing": "Pricing",
+    "guidelines": "Guidelines",
+    "faq": "FAQ",
+    "about": "About",
+    "aboutUs": "About Us",
+    "contact": "Contact",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "© 2026 AIHub. All rights reserved.",
+    "madeWith": "Made with ❤️"
+  }
+}
